@@ -25,7 +25,7 @@ def get_aqui_data():
 
         headers = {
             "accept-encoding": "gzip, deflate, br, zstd",
-            "authorization": "bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOjEsInBocFVzZXJJZCI6MSwiaWF0IjoxNzk0MTEyMTM3LCJleHAiOjE3OTQ3MTY5Mzd9.I3j-SDl7MAgvKawBuNL0VZ_AS5XSN0ExrvSYmenQ6EY",
+            "authorization": "bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySUQiOjEsInBocFVzZXJJZCI6MSwiaWF0IjoxNzk0NzA5MzEzLCJleHAiOjE3OTUzMTQxMTN9.XHqXfXiS2Q7VoYGmkc3yq_RGaSXk9IjDpyB9z3ZfZNs",
             "connection": "keep-alive",
             "origin": "https://aqi.in",
             "referer": "https://aqi.in/",
